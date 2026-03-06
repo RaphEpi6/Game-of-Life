@@ -8,8 +8,8 @@ import (
 
 //Taille ded la grille
 const (
-	width  = 236
-	height = 60
+	width  = 67
+	height = 67
 )
 
 func main() {
@@ -22,7 +22,7 @@ func main() {
 		}
 	}
 
-	// boucle infinie pour la brainrot animaation
+	// boucle 'for'tnite pour la brainrot animaation
 	for {
 		fmt.Print("\033[H\033[2J") // Code ANSI pour nettoyer le terminal
 		printBoard(board)
